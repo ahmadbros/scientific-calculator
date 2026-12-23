@@ -481,4 +481,53 @@ body.light-mode .history-item {
         font-size: 15px;
     }
 
+}/* Full Screen Responsive PWA Calculator */
+
+@media (max-width: 480px) {
+
+    html,
+    body {
+        width: 100%;
+        min-height: 100%;
+        margin: 0;
+    }
+
+    body {
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding: 0;
+        align-items: stretch;
+    }
+
+    .calculator {
+        width: 100%;
+        max-width: none;
+        min-height: 100vh;
+        min-height: 100dvh;
+        border-radius: 0;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .calculator-header {
+        flex-shrink: 0;
+    }
+
+    .display,
+    .history-panel {
+        flex-shrink: 0;
+    }
+
+    .buttons {
+        flex: 1;
+        grid-template-rows: repeat(7, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .buttons button {
+        min-height: 0;
+        height: 100%;
+        font-size: 18px;
+    }
 }
