@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Scientific Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <!-- Calculator Header -->
+        <div class="calculator-header">
+
+            <h1>Scientific Calculator</h1>
+
+            <div class="header-controls">
+                <button id="themeToggle">☀️</button>
+                <button id="angleMode">DEG</button>
+            </div>
+
+        </div>
+
+        <!-- Calculator Display -->
+        <div class="display">
+
+            <div id="history">Welcome!</div>
+
+            <input
+                type="text"
+                id="result"
+                value="0"
+                readonly
+            >
+
+        </div>
+
+        <!-- Separate Calculation History -->
+        <details class="history-panel">
+
+            <summary>📋 Calculation History</summary>
+
+            <div id="calculationHistory">
+                No calculations yet
+            </div>
+
+        </details>
+
+        <!-- Calculator Buttons -->
+        <div class="buttons">
+
+            <button>AC</button>
+            <button>DEL</button>
+            <button>%</button>
+            <button>÷</button>
+
+            <button>sin</button>
+            <button>cos</button>
+            <button>tan</button>
+            <button>√</button>
+
+            <button>xʸ</button>
+            <button>log</button>
+            <button>π</button>
+            <button>×</button>
+
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button>−</button>
+
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button>+</button>
+
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button>(</button>
+
+            <button>0</button>
+            <button>.</button>
+            <button>)</button>
+            <button>=</button>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
